@@ -7,5 +7,14 @@ Original file is located at
     https://colab.research.google.com/drive/1ZmQvq1-PDPF5x7OE_mk5KTLuDfRG2NKP
 """
 
-def sum_mahbub(x=3, y=5):
-  return x+y
+def sum_mahbub(x, y):
+    return x + y
+
+def subtract_mahbub(x, y):
+    return x - y
+
+def multiply_mahbub(x, y):
+    return x * y
+
+def divide_mahbub(x, y):
+    return x / y
